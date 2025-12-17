@@ -1,0 +1,11 @@
+{
+    "id": "ID",
+    "description": "My resource pack",
+    "items": [
+        {
+            "id": "shortsword",
+            "parent": "diamond_sword",
+            "texture_path": "shortsword.png"
+        }
+    ]
+}
